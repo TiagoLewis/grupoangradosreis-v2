@@ -533,7 +533,7 @@ addEventListener('load',function(){setTimeout(load,3000)});})();
 {
 /* ===== CONFIGURE AQUI ===== */
 const REDIRECT_URL = "https://chat.whatsapp.com/KOwDiOFSX9vFgGQ3omphWn"; // link do grupo do WhatsApp (onde o link da live será enviado)
-const SHEET_URL = ""; // URL do Apps Script (termina em /exec) que grava na planilha de leads
+const SHEET_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe50SS1nWuAho5319qow1xL2HI6mDyCEkd7EaZt-izGSZGfBA/formResponse"; // Google Forms ligado à planilha de leads
 const VIDEO_BASE = "https://angradosreis.institutosouto.com.br/video/"; // vídeos da plataforma (do site do Angra)
 /* depoimentos em vídeo (hospedados no site oficial do Instituto Souto) */
 const DEP_BASE = "https://siteoficial.institutosouto.com.br/";
@@ -684,7 +684,8 @@ form.addEventListener("submit", e => {
   else if (fone.length < 10) { tel.parentElement.classList.add("err"); erro = "Digite seu WhatsApp com DDD."; }
   if (erro) { msg.textContent = erro; return; }
   enviar.disabled = true; enviar.firstChild.textContent = "Enviando...";
-  const dados = new URLSearchParams({ nome, whatsapp: tel.value, utm_source: qs.get("utm_source") || "", utm_campaign: qs.get("utm_campaign") || "", utm_content: qs.get("utm_content") || "", pagina: location.href });
+  const origem = ["utm_source","utm_campaign","utm_content"].map(k => qs.get(k)).filter(Boolean).join(" | ") || "direto";
+  const dados = new URLSearchParams({ "entry.499320381": nome, "entry.704886327": tel.value, "entry.2078494984": origem });
   if (window.fbq) fbq("track", "Lead");
   const envio = SHEET_URL ? fetch(SHEET_URL, { method: "POST", mode: "no-cors", body: dados }).catch(() => {}) : Promise.resolve();
   Promise.race([envio, new Promise(r => setTimeout(r, 4000))]).then(sucesso);
