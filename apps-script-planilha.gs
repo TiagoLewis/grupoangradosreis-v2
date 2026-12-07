@@ -21,7 +21,7 @@ function doPost(e) {
     const aba = SpreadsheetApp.openById(ID_PLANILHA).getSheetByName(ABA);
     aba.appendRow([
       Utilities.formatDate(new Date(), "America/Sao_Paulo", "dd/MM/yyyy HH:mm:ss"),
-      p.nome || "", p.whatsapp || "", p.email || "",
+      p.nome || "", p.whatsapp || "",
       p.utm_source || "", p.utm_campaign || "", p.utm_content || "", p.pagina || ""
     ]);
     return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);
