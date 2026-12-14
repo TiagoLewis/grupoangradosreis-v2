@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>O Raio-X da banca IDIB · Live GCM Angra dos Reis | Instituto Souto</title>
-<meta name="description" content="Live gratuita com o Prof. Ismael Souto: o raio-X da banca IDIB para o concurso da Guarda de Angra dos Reis. Segunda-feira (07/12) às 20h.">
+<title>O sistema para hackear o edital da IDIB · GCM Angra dos Reis | Instituto Souto</title>
+<meta name="description" content="Descubra o sistema que o Prof. Ismael Souto desenvolveu para hackear o edital da IDIB e acelerar sua aprovação na Guarda de Angra dos Reis.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="O Raio-X da banca IDIB · GCM Angra dos Reis">
-<meta property="og:description" content="Live gratuita segunda (07/12) às 20h com o Prof. Ismael Souto.">
+<meta property="og:title" content="O sistema para hackear o edital da IDIB · GCM Angra dos Reis">
+<meta property="og:description" content="Estude o que a banca mais cobra, antecipe as pegadinhas e acelere sua aprovação na Guarda de Angra dos Reis.">
 <meta property="og:image" content="img/prof-ismael.webp">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -15,6 +15,7 @@
 <link rel="preload" as="image" href="img/bg-pol.webp" media="(min-width:768px)">
 <link rel="preload" href="fonts/InterDisplay-Medium.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/InterDisplay-Regular.woff" as="font" type="font/woff" crossorigin>
+<script>!function(){var m=new URLSearchParams(location.search).get("modo");document.documentElement.dataset.modo=m||(/v3/.test(location.hostname)?"botao":"form")}();</script>
 <style>
 /* Degular: coloque os arquivos em fonts/ (Degular-Semibold.woff2 e Degular-Bold.woff2). Sem eles, usa a Degular instalada ou a Inter Display. */
 @font-face{font-family:"Degular";src:local("Degular Semibold"),local("Degular-Semibold"),url(fonts/Degular-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -87,7 +88,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero-txt{position:relative;z-index:2;max-width:900px;margin:44px auto 0;padding:0 24px}
 .live{display:inline-flex;align-items:center;gap:9px;font:700 11.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(229,68,58,.14);border:1px solid rgba(229,68,58,.45);border-radius:99px;padding:7px 14px 7px 11px;white-space:nowrap}
 .live i{width:8px;height:8px;border-radius:50%;background:#e5443a;box-shadow:0 0 10px #e5443a;animation:blink 1.4s steps(2) infinite}
-.hero h1{margin-top:20px;font-family:var(--disp);font-weight:700;font-size:clamp(32px,4.2vw,58px);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.hero h1{margin-top:20px;font-family:var(--disp);font-weight:700;font-size:clamp(30px,3.6vw,50px);line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+/* V2 = formulário · V3 = só o botão para o grupo */
+.so-botao{display:none;flex-direction:column;align-items:center;gap:12px;margin:34px auto 0;max-width:640px}
+.so-botao .btn{width:100%;max-width:440px}
+html[data-modo="botao"] #form{display:none}
+html[data-modo="botao"] .so-botao{display:flex}
 .hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.sub{margin:22px auto 0;max-width:680px;font-size:18px;line-height:1.55;color:var(--soft);text-wrap:pretty}
 .hero p.sub b{color:#fff;font-weight:600}
@@ -329,7 +335,8 @@ footer{position:relative;padding:26px 20px 30px;text-align:center;font:500 11.5p
   .hero .ring-w{top:150px}
   .hero-txt{margin-top:30px;padding:0 20px}
   .live{font-size:10px;letter-spacing:.1em;padding:6px 12px 6px 10px}
-  .hero h1{font-size:clamp(28px,8.4vw,38px)}
+  .hero h1{font-size:clamp(25px,7vw,33px)}
+  .so-botao{margin-top:26px}
   .hero p.sub{font-size:16px}
   form{gap:10px;margin-top:26px}
   .fld input{padding:0 12px 0 40px;font-size:15px}
@@ -422,15 +429,16 @@ addEventListener('load',function(){setTimeout(load,3000)});})();
   <div class="hero-txt" id="inscricao">
     <div class="gm rv dl1"><img src="img/logo-gcm-angra.webp" alt="" width="185" height="240"><span>Guarda Municipal de<br><strong>Angra dos Reis</strong></span></div>
     <span class="live rv dl1"><i></i>Live gratuita · Segunda 07/12 · 20h</span>
-    <h1 class="rv dl2">O <span>raio-X da banca IDIB</span> que vai te colocar na frente na Guarda de Angra dos Reis</h1>
-    <p class="sub rv dl3">Eu hackeei a IDIB em Duque de Caxias e transformei alunos comuns em guardas aprovados. Agora fiz o mesmo para o concurso da Guarda de Angra dos Reis, e vou te mostrar tudo ao vivo, <b>nessa segunda-feira (07/12) às 20h.</b></p>
+    <h1 class="rv dl2">Descubra o sistema que eu desenvolvi para <span>hackear o edital da IDIB</span> e acelerar sua aprovação na Guarda de Angra dos Reis</h1>
+    <p class="sub rv dl3">Estude o que a banca <b>mais cobra</b>, antecipe suas <b>pegadinhas</b> e pare de desperdiçar tempo com conteúdos de baixa incidência enquanto seus concorrentes ainda tentam estudar o edital inteiro.</p>
     <form id="form" class="rv dl3" novalidate>
       <label class="fld"><input name="nome" type="text" autocomplete="name" placeholder="Seu nome" required aria-label="Seu nome"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></label>
       <label class="fld"><input name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="WhatsApp" required aria-label="Seu WhatsApp com DDD" maxlength="15"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></label>
       <p class="msg" id="msg" role="alert"></p>
-      <button class="btn" type="submit" id="enviar">Quero participar da live<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <p class="seg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>Seus dados estão seguros. 100% gratuito.</p>
+      <button class="btn" type="submit" id="enviar">Quero ter acesso ao sistema<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="seg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Entre no grupo VIP para receber o acesso à aula ao vivo.</p>
     </form>
+    <div class="so-botao rv dl3"><a class="btn" id="btnGrupo" href="https://chat.whatsapp.com/CAbjFP0rees5tVJMBOlyQF" rel="noopener">Quero ter acesso ao sistema<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="seg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Entre no grupo VIP para receber o acesso à aula ao vivo.</p></div>
   </div>
   <div class="palco" id="palcoHero">
     <div class="ring-w" aria-hidden="true"><div class="ring" data-ring></div></div>
@@ -454,25 +462,25 @@ addEventListener('load',function(){setTimeout(load,3000)});})();
 <!-- ================= 2ª DOBRA · PASSOS ================= -->
 <section class="passos">
   <div class="c">
-    <h2 class="tit rv"><span class="dgw">O que você precisa saber para</span> <span class="dgb">ter acesso à aula</span></h2>
+    <h2 class="tit rv"><span class="dgw">Como esse sistema pode colocar você</span> <span class="dgb">à frente da concorrência</span></h2>
     <div class="p-grid">
       <article class="passo rv"><span class="n">1</span>
         <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/><path d="m8.5 11.5 2.5 2.5 4.5-5"/></svg></div>
-        <h3>Entrar no nosso grupo VIP</h3>
-        <p>É no grupo do WhatsApp que o link da aula ao vivo vai ser enviado. Quem não estiver no grupo fica de fora.</p>
+        <h3>Decifre o padrão da IDIB</h3>
+        <p>Descubra os assuntos que a banca mais repete, como ela formula suas questões e quais pegadinhas utiliza para derrubar candidatos.</p>
       </article>
       <article class="passo rv dl1"><span class="n">2</span>
         <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/><path d="M19 3.5a6 6 0 0 1 2 3M5 3.5a6 6 0 0 0-2 3"/></svg></div>
-        <h3>Ficar ligado nas notificações</h3>
-        <p>Ative as notificações do grupo para receber o aviso na hora em que a live começar, segunda (07/12) às 20h.</p>
+        <h3>Elimine o estudo improdutivo</h3>
+        <p>Pare de estudar no escuro. Concentre seu tempo e esforço nos conteúdos com maior potencial de render pontos na prova.</p>
       </article>
       <article class="passo rv dl2"><span class="n">3</span>
         <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
-        <h3>Garanta seu material de estudos</h3>
-        <p>O material para a Guarda Municipal de Angra dos Reis é liberado no grupo para você acompanhar a aula.</p>
+        <h3>Encurte o caminho até a farda</h3>
+        <p>Conheça a estratégia de preparação que já ajudou alunos a conquistar a aprovação na Guarda de Duque de Caxias, em um concurso da mesma banca.</p>
       </article>
     </div>
-    <div class="acao rv"><a class="btn" href="#inscricao">Quero entrar no grupo VIP<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="acao rv"><a class="btn" href="#inscricao">Quero descobrir como hackear a IDIB<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
@@ -532,7 +540,7 @@ addEventListener('load',function(){setTimeout(load,3000)});})();
 <script>
 {
 /* ===== CONFIGURE AQUI ===== */
-const REDIRECT_URL = "https://chat.whatsapp.com/CAbjFP0rees5tVJMBOlyQF?s=cl&p=i&iam=2"; // link do grupo do WhatsApp (onde o link da live será enviado)
+const REDIRECT_URL = "https://chat.whatsapp.com/CAbjFP0rees5tVJMBOlyQF"; // link do grupo do WhatsApp (onde o link da live será enviado)
 const SHEET_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe50SS1nWuAho5319qow1xL2HI6mDyCEkd7EaZt-izGSZGfBA/formResponse"; // Google Forms ligado à planilha de leads
 const VIDEO_BASE = "https://angradosreis.institutosouto.com.br/video/"; // vídeos da plataforma (do site do Angra)
 /* depoimentos em vídeo (hospedados no site oficial do Instituto Souto) */
@@ -692,6 +700,10 @@ form.addEventListener("submit", e => {
 });
 
 document.getElementById("rdLink").href = REDIRECT_URL;
+/* V3: botão direto para o grupo */
+const btnGrupo = document.getElementById("btnGrupo");
+btnGrupo.href = REDIRECT_URL;
+btnGrupo.addEventListener("click", () => { if (window.fbq) fbq("track", "Lead"); });
 
 }
 </script>
